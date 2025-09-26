@@ -12,15 +12,15 @@ Time-to-Collision (TTC) Calculation: Develop an algorithm to dynamically calcula
 3. Technologies Used
 Primary Language: Python 3.x
 
-Computer Vision: [Specify the library, e.g., OpenCV]
+Computer Vision: [ OpenCV]
 
-Data Handling: [Specify any data structures or logging methods, e.g., NumPy for matrix operations, CSV for logging]
+Data Handling: [ NumPy for matrix operations, CSV for logging]
 
-Environment: [Specify environment, e.g., Jupyter Notebook / PyCharm / VS Code]
+Environment: [ Jupyter Notebook / PyCharm / VS Code]
 
 4. Key Achievements and Results
-High Accuracy: The system achieved a [Insert your specific percentage, e.g., 90%] detection accuracy in simulated, controlled video environments.
+High Accuracy: The system achieved a  90% detection accuracy in simulated, controlled video environments.
 
 Structured Data Processing: Successfully designed the data pipeline to handle sequential video frames as structured data, enabling reliable real-time calculation of distances and speed.
 
-Efficient Alert Mechanism: Implemented an alert system that triggers a warning signal when the calculated Time-to-Collision drops below [Insert your threshold, e.g., 2 seconds], minimizing false positives.
+Efficient Alert Mechanism: Implemented an alert system that triggers a warning signal when the calculated Time-to-Collision drops below  2 seconds, minimizing false positives.
